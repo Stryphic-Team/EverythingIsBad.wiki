@@ -43,7 +43,7 @@ This can be used to make multiple different items in the game
 # Food
   * Hot Cheaters
     * Cures mining fatigue
-  * Fung-os'
+  * Fung-O's
     * Cures nausea
   * Body Of Christ
     * Makes the player levitate
@@ -55,6 +55,8 @@ This can be used to make multiple different items in the game
     * Gives you a highness effect
   * Chicken Soup
     * Is used to cure the common cold
+  * Fried Dragon Egg
+    * Can be made by putting the Dragon Egg in a furnace. Restores 1 hunger.
 # Clothing
   * Santa Hat
   * Camouflage Shirt

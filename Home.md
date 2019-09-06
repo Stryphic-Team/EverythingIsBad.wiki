@@ -8,6 +8,8 @@
   * Mining Fatigue
   * Levitation(Last minute of the effect)
 * Common Cold
+  * Is contagious, can be spread by punching other mobs/players
+* Hepatitis
   * TBA
 
 # Poop
@@ -20,10 +22,13 @@ Poop(1 to 6 pieces (can be edited in the config)) will be put in your inventory 
 This can be used to make multiple different items in the game
 * Blocks
   * Poop Block(Of course)
-  * Poop Brick
-  * Poop Stone Bricks
+  * Poop Bricks
+  * Poop Brick Stairs
+  * Poop Brick Fence
 * Items
+  * Poop Brick
   * Substitute For Brown Dye
+  * Potion of Hepatitis
 
 # Explosives
 * Blocks

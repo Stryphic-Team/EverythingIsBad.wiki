@@ -13,7 +13,7 @@
 # Poop
 **Yes** we added poop to the game
 
-Poop(1 to 6 pieces) will be put in your inventory every 20 minutes
+Poop(1 to 6 pieces (can be edited in the config)) will be put in your inventory every 20 minutes (can be edited in the config)
 
 ## Poop Uses
 
@@ -27,10 +27,41 @@ This can be used to make multiple different items in the game
 
 # Explosives
 * Blocks
-  * Stupid TNT
-    * Produces stupid TNT entities in all directions
+  * Stupid ™ TNT
+    * Produces Stupid ™ TNT entities in all directions
 * Items
-  * Stupid TNT Gun
-    * Shoots 10 blocks of stupid TNT and has very long range
+  * Stupid ™ TNT Gun
+    * Shoots 10 blocks of Stupid ™ TNT and has very long range
+
+# Machines
+  * Generators
+    * Diaric Generator (10000RF/Diaria Bucket)
+    * Infinite Energy Block(Constant 1RF/t)
+  * Processing Machines
+    * Stupid ™ Core Machine (24000(One day) ticks at 1000RF/t)
+    * Dryer Machine (Converts Fluids to Solids (Power usage TBA))
+# Food
+  * Hot Cheaters
+  * Fung-os'
+  * Body Of Christ
+  * Cooked Body of Christ
+  * Aloe Vera
+  * Devils Cabbage
+  * Chicken Soup
+# Clothing
+  * Santa Hat
+  * Camouflage Shirt
+  * Cowboy Hat
+# Instruments
+  * Banjo
+  * String Bass
+# Plants
+  * Aloe Vera
+  * Happy Trees
+# Misc. Features
+  * All hostile mobs move many times faster than usual
+  * All animals poop
+  * Aloe vera spawns in deserts
+  * Additional records in the game
  
 

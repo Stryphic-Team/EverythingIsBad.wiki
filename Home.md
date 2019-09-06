@@ -27,8 +27,9 @@ This can be used to make multiple different items in the game
   * Poop Brick Fence
 * Items
   * Poop Brick
+  * Can be brewed to make Potion of Hepatitis
   * Substitute For Brown Dye
-  * Potion of Hepatitis
+  * Can fertilize plants
 
 # Explosives
 * Blocks

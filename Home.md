@@ -63,5 +63,7 @@ This can be used to make multiple different items in the game
   * All animals poop
   * Aloe vera spawns in deserts
   * Additional records in the game
+  * Blood spawns where you die
+  * Question mark blocks spawn in the world
  
 

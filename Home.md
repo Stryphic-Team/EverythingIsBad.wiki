@@ -42,21 +42,31 @@ This can be used to make multiple different items in the game
     * Dryer Machine (Converts Fluids to Solids (Power usage TBA))
 # Food
   * Hot Cheaters
+    * Cures mining fatigue
   * Fung-os'
+    * Cures nausea
   * Body Of Christ
+    * Makes the player levitate
   * Cooked Body of Christ
+    * Makes the player levitate
   * Aloe Vera
+    * Makes the player poop upon ingestion 
   * Devils Cabbage
+    * Gives you a highness effect
   * Chicken Soup
+    * Is used to cure the common cold
 # Clothing
   * Santa Hat
   * Camouflage Shirt
   * Cowboy Hat
 # Instruments
   * Banjo
+    * Can be played with a midi keyboard
   * String Bass
+    * Can be played with a midi keyboard
 # Plants
   * Aloe Vera
+    * Makes the player poop upon ingestion 
   * Happy Trees
 # Misc. Features
   * All hostile mobs move many times faster than usual
